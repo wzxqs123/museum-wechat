@@ -1,0 +1,413 @@
+{
+  "globalStyle": {
+    "navigationStyle": "default",
+    "navigationBarTitleText": "unibest",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFFFFF"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue",
+      "^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)": "z-paging/components/z-paging$1/z-paging$1.vue"
+    }
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#5BB4E8",
+    "backgroundColor": "#F8F8F8",
+    "borderStyle": "black",
+    "height": "50px",
+    "fontSize": "10px",
+    "iconWidth": "24px",
+    "spacing": "3px",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "icon": "/static/tabbar/home.png",
+        "selectIcon": "/static/tabbar/select-home.png",
+        "iconType": "local"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "我的",
+        "icon": "/static/tabbar/my.png",
+        "selectIcon": "/static/tabbar/select-my.png",
+        "iconType": "local"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "type": "home",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/all-reviews/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarBackgroundColor": "#fff",
+        "navigationBarTitleText": "全部评价",
+        "backgroundColor": "#f00"
+      }
+    },
+    {
+      "path": "pages/destined/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "预定"
+      }
+    },
+    {
+      "path": "pages/edit-my-info/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "编辑资料"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "登录/注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "type": "page",
+      "layout": "tabbar",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/order-details/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "mp-weixin": {
+          "usingComponents": {
+            "materialPlugin": "plugin://materialPlugin/cell"
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/order-details-hotel/index copy",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "订单详情"
+      }
+    },
+    {
+      "path": "pages/order-details-hotel/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/order-details-landmark-ticket/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "我的订单",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/package-select/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "预定订单"
+      }
+    },
+    {
+      "path": "pages/refund-request/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "退款申请"
+      }
+    },
+    {
+      "path": "pages/scenic-spot-details/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/set-up/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/travelers/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "常用信息"
+      }
+    },
+    {
+      "path": "pages/travelers-create/index",
+      "type": "page",
+      "layout": "default",
+      "style": {
+        "navigationBarTitleText": "常用信息"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages-sub",
+      "pages": [
+        {
+          "path": "all-qa/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "嗨嗨问答"
+          }
+        },
+        {
+          "path": "book-tickets/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "填写订单信息"
+          }
+        },
+        {
+          "path": "collection/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarBackgroundColor": "#fff",
+            "navigationBarTitleText": "收藏"
+          }
+        },
+        {
+          "path": "contact-us/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "畅行天下"
+          }
+        },
+        {
+          "path": "drawing-map/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "path": "fill-order/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "填写订单信息"
+          }
+        },
+        {
+          "path": "invoice/invoice",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "发票",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "Invoice-progress/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "发票进度"
+          }
+        },
+        {
+          "path": "location-select/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "目的地选择"
+          }
+        },
+        {
+          "path": "login-account/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "登录账号"
+          }
+        },
+        {
+          "path": "map/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "地图"
+          }
+        },
+        {
+          "path": "my-order/index-copy",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "我的订单"
+          }
+        },
+        {
+          "path": "my-order/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "我的订单"
+          }
+        },
+        {
+          "path": "now-playing/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "正在播放"
+          }
+        },
+        {
+          "path": "pay/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "支付"
+          }
+        },
+        {
+          "path": "pay-result/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "支付结果"
+          }
+        },
+        {
+          "path": "privacy-agreement/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "隐私协议"
+          }
+        },
+        {
+          "path": "scenic-activity/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "景点活动"
+          }
+        },
+        {
+          "path": "search-keywords/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "搜索"
+          }
+        },
+        {
+          "path": "select-travelers/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "出行人"
+          }
+        },
+        {
+          "path": "user-agreement/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "协议授权"
+          }
+        },
+        {
+          "path": "voucher/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "全部订单"
+          }
+        },
+        {
+          "path": "hotel/hotel-date-select/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "日期选择"
+          }
+        },
+        {
+          "path": "hotel/hotel-detail/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "酒店详情"
+          }
+        },
+        {
+          "path": "hotel/hotel-detail-facilities/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "详情·设施"
+          }
+        },
+        {
+          "path": "hotel/hotel-fill-order/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "订单确认",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "hotel/hotel-image/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "相册"
+          }
+        },
+        {
+          "path": "hotel/hotel-list/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "酒店列表"
+          }
+        }
+      ]
+    }
+  ]
+}
